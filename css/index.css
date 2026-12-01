@@ -533,3 +533,8 @@ html {
   line-height: 30px;
   font-weight: 500;
 }
+
+.footer-con-right p a {
+  color: inherit;
+  text-decoration: none;
+}
